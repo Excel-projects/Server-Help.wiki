@@ -11,7 +11,7 @@ ExitProcedure:
 ErrTrap:
     Select Case err.Number
         Case Is <> 0
-            Call ErrorMsg("ProcedureNameHere", "ModuleNameHere", err.Number, err.Description)
+            Call DisplayErrorMessage("ProcedureNameHere", "ModuleNameHere", err.Number, err.Description)
             Resume ExitProcedure
         Case Else
             Resume ExitProcedure
@@ -21,7 +21,7 @@ End Sub
 ```
 
 ```visual basic
-Public Sub ErrorMsg( _
+Public Sub DisplayErrorMessage( _
 ByVal procedure As String, _
 ByVal module As String, _
 ByVal errNbr As Double, _
