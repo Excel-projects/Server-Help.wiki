@@ -1,3 +1,5 @@
+In a procedure error trap use the following:
+
 ```visual basic
 Public Sub ProcedureNameHere()
 On Error GoTo ErrTrap
@@ -19,6 +21,7 @@ ErrTrap:
     
 End Sub
 ```
+In a module use the following:
 
 ```visual basic
 Public Sub DisplayErrorMessage( _
