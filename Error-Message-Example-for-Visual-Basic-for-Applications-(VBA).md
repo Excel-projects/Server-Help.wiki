@@ -1,4 +1,26 @@
 ```visual basic
+Public Sub ProcedureNameHere()
+On Error GoTo ErrTrap
+
+  'detail code here
+
+ExitProcedure:
+    On Error Resume Next
+    Exit Sub
+    
+ErrTrap:
+    Select Case err.Number
+        Case Is <> 0
+            Call ErrorMsg("ProcedureNameHere", "ModuleNameHere", err.Number, err.Description)
+            Resume ExitProcedure
+        Case Else
+            Resume ExitProcedure
+    End Select
+    
+End Sub
+```
+
+```visual basic
 Public Sub ErrorMsg( _
 ByVal procedure As String, _
 ByVal module As String, _
