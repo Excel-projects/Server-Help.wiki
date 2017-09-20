@@ -21,6 +21,7 @@ ErrTrap:
     
 End Sub
 ```
+
 In a module use the following:
 
 ```vb.net
