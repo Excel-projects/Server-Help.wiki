@@ -1,6 +1,6 @@
 In a procedure error trap use the following:
 
-```visual basic
+```vb.net
 Public Sub ProcedureNameHere()
 On Error GoTo ErrTrap
 
@@ -23,7 +23,7 @@ End Sub
 ```
 In a module use the following:
 
-```visual basic
+```vb.net
 Public Sub DisplayErrorMessage( _
 ByVal procedure As String, _
 ByVal module As String, _
